@@ -6,6 +6,7 @@ const textExts = new Set([".ts", ".tsx", ".js", ".mjs", ".css", ".txt", ".xml", 
 
 const banned = [
   { name: "gmail.com", re: /gmail\.com/i },
+  { name: "remote", re: /remote/i },
   { name: "em dash", re: /\u2014/ },
   { name: "en dash", re: /\u2013/ },
   { name: "Abu Dhabi", re: /Abu Dhabi/i },
