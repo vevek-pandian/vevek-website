@@ -287,7 +287,7 @@ export default function HomePage() {
               <div className="role">
                 <div className="when">
                   Apr 2024 to present
-                  <span className="loc">UAE, remote</span>
+                  <span className="loc">UAE</span>
                 </div>
                 <div>
                   <h3>Head of Engineering</h3>

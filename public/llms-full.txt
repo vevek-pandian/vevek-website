@@ -44,7 +44,7 @@ Established governance covering LLM evaluation, guardrails, human-in-the-loop re
 
 ## Career
 
-Apr 2024 to present, UAE, remote
+Apr 2024 to present, UAE
 Head of Engineering, Enterprise AI and Modular ERP
 Leads engineering and AI for an AI-first modular ERP platform and AI-native enterprise SaaS products serving multiple enterprise clients, delivered by a 50+ person globally distributed organization.
 
