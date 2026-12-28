@@ -1,0 +1,79 @@
+# Vevek Pandian: executive profile
+
+Vevek Pandian is an AI engineering leader based in the United Arab Emirates. He is Head of Engineering for a 50+ person global organization building an AI-first modular ERP platform and AI-native enterprise SaaS products for multiple enterprise clients.
+
+Contact: hello@vevekpandian.com
+LinkedIn: https://www.linkedin.com/in/vevekpandian
+Site: https://vevekpandian.com
+Writing: https://jaggedmap.com
+
+## Leadership
+
+He sets AI and technology direction, builds the organization that can deliver it, and keeps architecture tied to business outcomes.
+
+AI engineering strategy and production:
+- Taking GenAI, LLM, RAG and agentic capabilities from prototype to production, with evaluation, guardrails and cost control built in
+- GenAI assistants inside core ERP workflows
+- RAG and agentic Q&A over operational data
+- Predictive ML and AI-native engineering
+
+Organization scaling and P&L:
+- 50 to 60+ person distributed organizations
+- $5M+ in budgets, full P&L and build-vs-buy
+- Multi-year roadmaps with CEOs and the C-suite
+
+AI governance, delivery and reliability:
+- Governance aligned with Responsible AI, the EU AI Act and NIST AI RMF
+- Delivery discipline, reliability and developer experience
+- A 20% reduction in vehicle upselling through ML
+
+## AI in production
+
+Enterprise AI and ERP, 2024 to present:
+Set the AI engineering strategy across an AI-first modular ERP platform and AI-native enterprise SaaS products serving multiple enterprise clients. Embedded GenAI automation, AI assistants and data-driven insights into core ERP workflows. Shipped LLM features that generate training lessons and quizzes, turn training material into audio briefings, and draft audit remarks.
+
+- 50+ person globally distributed organization
+- $1M annual engineering budget with full P&L ownership
+- GenAI assistants, RAG and agentic workflows in production
+
+Global mobility, 2019 to 2024:
+Spearheaded ML features that match rental vehicles to demand using historical reservation data and precomputed vehicle scoring. Outcome: 20% reduction in vehicle upselling, with improved vehicle utilization.
+
+Responsible AI:
+Established governance covering LLM evaluation, guardrails, human-in-the-loop review, data privacy and token cost management, aligned with Responsible AI principles, the EU AI Act and the NIST AI Risk Management Framework.
+
+## Career
+
+Apr 2024 to present, UAE, remote
+Head of Engineering, Enterprise AI and Modular ERP
+Leads engineering and AI for an AI-first modular ERP platform and AI-native enterprise SaaS products serving multiple enterprise clients, delivered by a 50+ person globally distributed organization.
+
+Nov 2019 to Mar 2024, India and Europe
+Senior Engineering Manager, Global Mobility Platform
+Led the fulfillment engineering organization, from reservation through vehicle handover, for a global mobility platform operating in 100+ countries. 60+ engineers, $4M annual budget, 30% higher engagement.
+
+Aug 2016 to Oct 2019, Saudi Arabia
+Head of Engineering, Multi-Domain SaaS and Payments
+Built the engineering function from the ground up and led development, QA and release for SaaS, web and mobile products in fintech, e-commerce, healthcare, ERP and IoT.
+
+2005 to 2016, United States and India
+Earlier engineering leadership across financial data, identity and enterprise systems. Grew from senior software engineer to team lead, technical architect and technical manager.
+
+Full employer chronology is on LinkedIn: https://www.linkedin.com/in/vevekpandian
+
+## Writing
+
+Author of Jagged Map, an independent AI thought-leadership series and publication at https://jaggedmap.com. Practical analysis on where AI excels, where it fails, and how leaders and engineering teams build for both.
+
+## Education
+
+- MBA, Business Analytics, Birla Institute of Technology and Science, BITS Pilani, India, 2022 to 2024
+- MS, Computer Science, The University of Texas at Arlington, United States, 2007 to 2009
+- BE, Electronics and Instrumentation, Birla Institute of Technology and Science, BITS Pilani, India, 2001 to 2005
+
+## Contact
+
+For executive leadership conversations, AI engineering strategy, or advisory discussions:
+- Email: hello@vevekpandian.com
+- LinkedIn: https://www.linkedin.com/in/vevekpandian
+- Location: United Arab Emirates
