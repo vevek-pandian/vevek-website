@@ -30,7 +30,7 @@ export default function HomePage() {
                 to production.
               </p>
               <div className="hero-cta">
-                <a className="btn primary" href={site.linkedin}>
+                <a className="btn primary" href={site.linkedin} target="_blank" rel="noopener noreferrer">
                   <LinkedInIcon />
                   Connect on LinkedIn
                 </a>
@@ -361,7 +361,11 @@ export default function HomePage() {
               </div>
             </div>
             <p className="career-note">
-              Full employer chronology available on <a href={site.linkedin}>LinkedIn</a>.
+              Full employer chronology available on{" "}
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+              .
             </p>
           </div>
         </section>
@@ -376,7 +380,7 @@ export default function HomePage() {
                 AI excels, where it fails, and how leaders and engineering teams build for both.
               </p>
               <div className="cta">
-                <a className="btn dark" href={site.jaggedmap}>
+                <a className="btn dark" href={site.jaggedmap} target="_blank" rel="noopener noreferrer">
                   Visit JaggedMap.com <ArrowIcon />
                 </a>
               </div>
@@ -460,7 +464,7 @@ export default function HomePage() {
                 <a className="btn primary" href={`mailto:${site.email}`}>
                   Email Vevek
                 </a>
-                <a className="btn outline" href={site.linkedin}>
+                <a className="btn outline" href={site.linkedin} target="_blank" rel="noopener noreferrer">
                   Connect on LinkedIn
                 </a>
               </div>
@@ -470,7 +474,7 @@ export default function HomePage() {
                 <span className="k">Email</span>
                 <span className="v">{site.email}</span>
               </a>
-              <a href={site.linkedin}>
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer">
                 <span className="k">LinkedIn</span>
                 <span className="v">linkedin.com/in/vevekpandian</span>
               </a>
