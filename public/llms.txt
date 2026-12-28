@@ -1,0 +1,29 @@
+# Vevek Pandian
+
+> Head of Engineering in the UAE. AI engineering leader for systems that ship in production.
+
+Vevek Pandian is Head of Engineering leading a 50+ person global organization building an AI-first modular ERP platform and AI-native enterprise SaaS products for multiple enterprise clients. He has 20+ years scaling engineering organizations, owning budgets and P&L, and taking GenAI, RAG and agentic AI from prototype to production.
+
+- Site: https://vevekpandian.com
+- Email: hello@vevekpandian.com
+- LinkedIn: https://www.linkedin.com/in/vevekpandian
+- Writing: https://jaggedmap.com
+- Location: United Arab Emirates
+
+## Focus
+
+- AI engineering strategy and production: GenAI, LLM, RAG and agentic capabilities, with evaluation, guardrails and cost control
+- Organization scaling and P&L: distributed teams, hiring, OKRs, career paths, budgets
+- AI governance, delivery and reliability, aligned with Responsible AI, the EU AI Act and NIST AI RMF
+
+## Selected outcomes
+
+- 20+ years in engineering
+- 60+ engineers scaled
+- $5M+ budgets with full P&L
+- 100+ countries at enterprise scale
+- 20% reduction in vehicle upselling through ML demand-supply matching
+
+## Optional
+
+- Full profile: https://vevekpandian.com/llms-full.txt
