@@ -9,4 +9,5 @@ export const site = {
   jaggedmap: "https://jaggedmap.com",
   location: "United Arab Emirates",
   locationShort: "UAE",
+  gaMeasurementId: "G-CCWMZQGKFP",
 } as const;
